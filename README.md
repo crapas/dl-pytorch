@@ -15,6 +15,13 @@
 - **전자책 구매하기** [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013759927) | [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=405694630) | [Yes24](https://www.yes24.com/product/goods/199676875)
 
 ---
+### 중요한 수정 사항 또는 알림
+
+- 3장의 연습문제 3-7, 3-11에 사용할 데이터 파일을 교체했습니다. 대상 파일은 `data` 디렉터리의 `ch3_exercise_1.csv`, `ch3_exercise_2.csv`, `ch3_exercise_3.csv`, `ch3_exercise_4.csv` 네 파일입니다. 변경된 파일은 기존 파일과 내용은 같지만, 데이터의 배치 순서가 다릅니다. 기존 파일로도 문제는 풀 수 있으나 원래 저자의 의도와 달리 파일이 구성되었습니다. 물론 저자의 실수입니다. 사과 드리며, 양해 부탁드립니다.
+- 12-4절의 예제에서 사용하는 모델에 중요한 변경 사항이 있습니다. 디스커션즈의 [알림 글](https://github.com/crapas/dl-pytorch/discussions/2)을 확인하시기 바랍니다.
+
+---
+
 
 ### [바로가기](https://crapas.github.io/dl-pytorch/)
 
