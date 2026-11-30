@@ -7,8 +7,8 @@
 - **공지, 질문과 답변** [깃허브 Discussions](https://github.com/crapas/dl-pytorch/discussions)
     - 12-4절 예제 실행 환경 변경과 관련된 공지가 등록되었습니다.
 - **[직관 딥러닝 with 파이토치](https://www.youtube.com/@dl-pytorch)**(유튜브): 각 절별 핵심 요약 및 연습문제 해설 동영상 (월~금 오후 6시 순차 업데이트 중)
-    - 3-2절 연습문제 3-5까지의 동영상이 업데이트 되었습니다.
-    - 11/23~11/27에는 3-2절의 남은 연습문제와 3-3절의 콘텐츠가 업데이트됩니다.
+    - 3-3절 연습문제 3-11까지의 동영상이 업데이트 되었습니다.
+    - 11/30~12/4에는 3장의 남은 연습문제와 4-1절, 4-2절의 콘텐츠가 업데이트됩니다.
 - **[직구 딥러닝 with 파이토치](https://ties-pytorch.blogspot.com/)**(블로그): 책, 딥러닝과 파이토치에 관한 글을 가끔 게시하는 기술 블로그
     - 다층 퍼셉트론 역전파 과정의 수식 전개에 관한 글이 업데이트 되었습니다(11/15)
 - **종이책 구매하기** [교보문고](https://product.kyobobook.co.kr/detail/S000221515403) | [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=403419651&start=pcsearch_auto) | [Yes24](https://www.yes24.com/product/goods/197292161)

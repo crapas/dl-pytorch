@@ -36,8 +36,13 @@
 | 3-2 | 핵심 요약 | [본문 예제](../code_examples/ch03/03-02_example.ipynb) | [유튜브](https://youtu.be/3QmBgqL3vQE) |
 | | 연습문제 3-3, 3-4 | [문제 풀이](ch03/03-03_03-04.ipynb) | [유튜브](https://youtu.be/YvTx606HS2U) |
 | | 연습문제 3-5, 3-8(도전문제) | [문제 풀이](ch03/03-05_03-08.ipynb) | [유튜브](https://youtu.be/hV0CjyIFFkI) |
-| | 연습문제 3-6 | [문제 풀이](ch03/03-06.ipynb) | [유튜브](https://youtu.be/xi8ulo0wWnA) (11/23 18시 업로드) |
-| | 연습문제 3-7 | [문제 풀이](ch03/03-07.ipynb) | [유튜브](https://youtu.be/_wGfQbTepG8) (11/24 18시 업로드) |
-| 3-3 | 핵심 요약 | [본문 예제](../code_examples/ch03/03-03_example.ipynb) | [유튜브](https://youtu.be/R0knBjvzNis) (11/25 18시 업로드) |
-| | 연습문제 3-9, 3-10 | [문제 풀이](ch03/03-09_03-10.ipynb) | [유튜브](https://youtu.be/70lJMwz3X8E) (11/26 18시 업로드) |
-| | 연습문제 3-11 | [문제 풀이](ch03/03-11.ipynb) | [유튜브](https://youtu.be/fyr7auYcDCY) (11/27 18시 업로드) |
+| | 연습문제 3-6 | [문제 풀이](ch03/03-06.ipynb) | [유튜브](https://youtu.be/xi8ulo0wWnA) |
+| | 연습문제 3-7 | [문제 풀이](ch03/03-07.ipynb) | [유튜브](https://youtu.be/_wGfQbTepG8) |
+| 3-3 | 핵심 요약 | [본문 예제](../code_examples/ch03/03-03_example.ipynb) | [유튜브](https://youtu.be/R0knBjvzNis) |
+| | 연습문제 3-9, 3-10 | [문제 풀이](ch03/03-09_03-10.ipynb) | [유튜브](https://youtu.be/70lJMwz3X8E) |
+| | 연습문제 3-11 | [문제 풀이](ch03/03-11.ipynb) | [유튜브](https://youtu.be/fyr7auYcDCY) |
+| | 연습문제 3-12 (도전문제) | [문제 풀이](ch03/03-12.ipynb) | [유튜브](https://youtu.be/WYcTH257Gx0) (11/30 18시 업로드) |
+| 4-1 | 핵심 요약 | [본문 예제](../code_examples/ch04/04-01_example.ipynb) | [유튜브](https://youtu.be/vtnF_bpKM0k) (12/1 18시 업로드) |
+| | 연습문제 4-1, 4-2 | [문제 풀이](ch04/04-01_04-02.ipynb) | [유튜브](https://youtu.be/GtSBMlFOXws) (12/2 18시 업로드) |
+| | 연습문제 4-3 (도전문제) | [문제 풀이](ch04/04-03.ipynb) | [유튜브](https://youtu.be/5EOZFz6Oiio) (12/3 18시 업로드) |
+| 4-2 | 핵심 요약 | [본문 예제](../code_examples/ch04/04-02_example.ipynb) | [유튜브](https://youtu.be/hc3_h5UoZTA) (12/4 18시 업로드) |
