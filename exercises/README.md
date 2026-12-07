@@ -3,6 +3,7 @@
 
 ## 공개 방식
 - **풀이 노트북**은 매주 월요일에 그 주에 다룰 분량을 한꺼번에 올립니다. 아래 표의 링크로 바로 볼 수 있습니다.
+    - 현재는 **연습문제 4-9**까지 업로드 되어 있습니다.
 - **해설 동영상**은 월요일부터 금요일까지 매일 오후 6시에 한 편씩 공개됩니다. 이번 주에 올라가는 동영상은 링크 옆에 업로드 시각을 적어 두었습니다.
     - 업로드 시각 이전에는 동영상 링크가 열리지 않습니다.
 - 이 일정은 저자의 사정에 따라 변경 또는 연기될 수 있습니다.
@@ -15,7 +16,7 @@
 | 1-1 | 핵심 요약 | [본문 예제](../code_examples/ch01/01-01_example.ipynb) | [유튜브](https://youtu.be/1V4IWJFYtWc) |
 | | 연습문제 1-1, 1-2, 1-3 | [문제 풀이](ch01/01-01_01-03.ipynb) | [유튜브](https://youtu.be/8mrSSMDUzws) |
 | | 연습문제 1-4 | [문제 풀이](ch01/01-04.ipynb) | [유튜브](https://youtu.be/3SfDAgk3tAc) |
-| | 연습문제 1-5 (도전문제) | [문제 풀이](ch01/01-05.ipynb) | [유튜브](https://youtu.be/Rz39GbRMleA) |
+| | 연습문제 1-5(도전문제) | [문제 풀이](ch01/01-05.ipynb) | [유튜브](https://youtu.be/Rz39GbRMleA) |
 | 1-2 | 핵심 요약 | [본문 예제](../code_examples/ch01/01-02_example.ipynb) | [유튜브](https://youtu.be/zh2AjHQVCoo) |
 | | 연습문제 1-6, 1-7 | [문제 풀이](ch01/01-06_01-07.ipynb) | [유튜브](https://youtu.be/NG6gE9Hu4dk) |
 | 1-3 | 핵심 요약 | [본문 예제](../code_examples/ch01/01-03_example.ipynb) | [유튜브](https://youtu.be/cJQJPKLDUgE) |
@@ -41,8 +42,13 @@
 | 3-3 | 핵심 요약 | [본문 예제](../code_examples/ch03/03-03_example.ipynb) | [유튜브](https://youtu.be/R0knBjvzNis) |
 | | 연습문제 3-9, 3-10 | [문제 풀이](ch03/03-09_03-10.ipynb) | [유튜브](https://youtu.be/70lJMwz3X8E) |
 | | 연습문제 3-11 | [문제 풀이](ch03/03-11.ipynb) | [유튜브](https://youtu.be/fyr7auYcDCY) |
-| | 연습문제 3-12 (도전문제) | [문제 풀이](ch03/03-12.ipynb) | [유튜브](https://youtu.be/WYcTH257Gx0) (11/30 18시 업로드) |
-| 4-1 | 핵심 요약 | [본문 예제](../code_examples/ch04/04-01_example.ipynb) | [유튜브](https://youtu.be/vtnF_bpKM0k) (12/1 18시 업로드) |
-| | 연습문제 4-1, 4-2 | [문제 풀이](ch04/04-01_04-02.ipynb) | [유튜브](https://youtu.be/GtSBMlFOXws) (12/2 18시 업로드) |
-| | 연습문제 4-3 (도전문제) | [문제 풀이](ch04/04-03.ipynb) | [유튜브](https://youtu.be/5EOZFz6Oiio) (12/3 18시 업로드) |
-| 4-2 | 핵심 요약 | [본문 예제](../code_examples/ch04/04-02_example.ipynb) | [유튜브](https://youtu.be/hc3_h5UoZTA) (12/4 18시 업로드) |
+| | 연습문제 3-12(도전문제) | [문제 풀이](ch03/03-12.ipynb) | [유튜브](https://youtu.be/WYcTH257Gx0) |
+| 4-1 | 핵심 요약 | [본문 예제](../code_examples/ch04/04-01_example.ipynb) | [유튜브](https://youtu.be/vtnF_bpKM0k) |
+| | 연습문제 4-1, 4-2 | [문제 풀이](ch04/04-01_04-02.ipynb) | [유튜브](https://youtu.be/GtSBMlFOXws) |
+| | 연습문제 4-3(도전문제) | [문제 풀이](ch04/04-03.ipynb) | [유튜브](https://youtu.be/5EOZFz6Oiio) |
+| 4-2 | 핵심 요약 | [본문 예제](../code_examples/ch04/04-02_example.ipynb) | [유튜브](https://youtu.be/hc3_h5UoZTA) |
+| | 연습문제 4-4, 4-5(도전문제) | [문제 풀이](ch04/04-04_04-05.ipynb) | [유튜브](https://youtu.be/CsJQyE0lM6w) (12/7 18시 업로드) |
+| 4-3 | 핵심 요약 | [본문 예제](../code_examples/ch04/04-03_example.ipynb) | [유튜브](https://youtu.be/UdtUpM3BR-A) (12/8 18시 업로드) |
+| | 연습문제 4-6, 4-7 | [문제 풀이](ch04/04-06_04-07.ipynb) | [유튜브](https://youtu.be/gls7jQwfnLk) (12/9 18시 업로드) |
+| | 연습문제 4-8 | [문제 풀이](ch04/04-08.ipynb) | [유튜브](https://youtu.be/385D5neiKaI) (12/10 18시 업로드) |
+| | 연습문제 4-9(도전문제) | [문제 풀이](ch04/04-09.ipynb) | [유튜브](https://youtu.be/9ZUuB2WdovU) (12/11 18시 업로드) |
