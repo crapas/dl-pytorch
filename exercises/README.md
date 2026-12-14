@@ -6,6 +6,7 @@
     - 현재는 **연습문제 4-9**까지 업로드 되어 있습니다.
 - **해설 동영상**은 월요일부터 금요일까지 매일 오후 6시에 한 편씩 공개됩니다. 이번 주에 올라가는 동영상은 링크 옆에 업로드 시각을 적어 두었습니다.
     - 업로드 시각 이전에는 동영상 링크가 열리지 않습니다.
+    - 녹음 장비 문제로 12/14~12/18 한 주간 쉬어 갑니다. 12/21(월)부터 5장 콘텐츠로 재개합니다.
 - 이 일정은 저자의 사정에 따라 변경 또는 연기될 수 있습니다.
 - 순차 공개 일정과 무관하게 특정 문제에 대한 문의사항은 [깃허브 디스커션즈](https://github.com/crapas/dl-pytorch/discussions)에 질문 남겨주세요.
 
@@ -47,8 +48,8 @@
 | | 연습문제 4-1, 4-2 | [문제 풀이](ch04/04-01_04-02.ipynb) | [유튜브](https://youtu.be/GtSBMlFOXws) |
 | | 연습문제 4-3(도전문제) | [문제 풀이](ch04/04-03.ipynb) | [유튜브](https://youtu.be/5EOZFz6Oiio) |
 | 4-2 | 핵심 요약 | [본문 예제](../code_examples/ch04/04-02_example.ipynb) | [유튜브](https://youtu.be/hc3_h5UoZTA) |
-| | 연습문제 4-4, 4-5(도전문제) | [문제 풀이](ch04/04-04_04-05.ipynb) | [유튜브](https://youtu.be/CsJQyE0lM6w) (12/7 18시 업로드) |
-| 4-3 | 핵심 요약 | [본문 예제](../code_examples/ch04/04-03_example.ipynb) | [유튜브](https://youtu.be/UdtUpM3BR-A) (12/8 18시 업로드) |
-| | 연습문제 4-6, 4-7 | [문제 풀이](ch04/04-06_04-07.ipynb) | [유튜브](https://youtu.be/gls7jQwfnLk) (12/9 18시 업로드) |
-| | 연습문제 4-8 | [문제 풀이](ch04/04-08.ipynb) | [유튜브](https://youtu.be/385D5neiKaI) (12/10 18시 업로드) |
-| | 연습문제 4-9(도전문제) | [문제 풀이](ch04/04-09.ipynb) | [유튜브](https://youtu.be/9ZUuB2WdovU) (12/11 18시 업로드) |
+| | 연습문제 4-4, 4-5(도전문제) | [문제 풀이](ch04/04-04_04-05.ipynb) | [유튜브](https://youtu.be/CsJQyE0lM6w) |
+| 4-3 | 핵심 요약 | [본문 예제](../code_examples/ch04/04-03_example.ipynb) | [유튜브](https://youtu.be/UdtUpM3BR-A) |
+| | 연습문제 4-6, 4-7 | [문제 풀이](ch04/04-06_04-07.ipynb) | [유튜브](https://youtu.be/gls7jQwfnLk) |
+| | 연습문제 4-8 | [문제 풀이](ch04/04-08.ipynb) | [유튜브](https://youtu.be/385D5neiKaI) |
+| | 연습문제 4-9(도전문제) | [문제 풀이](ch04/04-09.ipynb) | [유튜브](https://youtu.be/9ZUuB2WdovU) |
